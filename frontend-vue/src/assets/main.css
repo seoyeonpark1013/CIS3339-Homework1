@@ -1,0 +1,302 @@
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: "Nunito", "Segoe UI", Arial, sans-serif;
+  color: #365d80;
+  background: #edf8ff;
+  font-synthesis: none;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  line-height: 1.7;
+  background:
+    radial-gradient(circle at 10% 10%, #ffffff 0, transparent 30%),
+    radial-gradient(circle at 90% 30%, #d4edff 0, transparent 35%),
+    linear-gradient(135deg, #edf8ff, #f5fbff);
+}
+
+#app {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+/* Navigation */
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 12px 18px;
+  border: 2px solid #dcefff;
+  border-radius: 50px;
+  margin-bottom: 30px;
+  box-shadow: 0 5px 18px #a8d5f025;
+}
+
+nav a {
+  color: #527b99;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px 24px;
+  border-radius: 30px;
+  transition: all 0.2s ease;
+}
+
+nav a:hover {
+  background: #edf8ff;
+}
+
+nav a.router-link-exact-active {
+  background: #b9e2fc;
+  color: #285b80;
+}
+
+/* Headings */
+
+h1, h2, h3 {
+  color: #365d80;
+  font-weight: 750;
+  letter-spacing: -0.5px;
+}
+
+h1 {
+  font-size: 32px;
+  margin-top: 25px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+/* Forms */
+
+form {
+  background: #ffffff;
+  padding: 26px;
+  border: 2px solid #dcefff;
+  border-radius: 26px;
+  margin-bottom: 26px;
+  box-shadow: 0 8px 25px #8bc5eb18;
+}
+
+label {
+  display: inline-block;
+  font-weight: 600;
+  color: #527b99;
+  margin-bottom: 8px;
+}
+
+input, select {
+  background: #f5fbff;
+  color: #365d80;
+  border: 2px solid #d4eafa;
+  border-radius: 16px;
+  padding: 11px 15px;
+  font-family: inherit;
+  font-size: 15px;
+  max-width: 100%;
+  margin: 4px;
+  transition: all 0.2s ease;
+}
+
+input::placeholder {
+  color: #8ba7ba;
+}
+
+input:focus, select:focus {
+  outline: none;
+  background: white;
+  border-color: #78bce8;
+  box-shadow: 0 0 0 4px #dcefff;
+}
+
+/* Buttons */
+
+button {
+  background: #b9e2fc;
+  color: #285b80;
+  border: 1px solid #a5d5f4;
+  border-radius: 30px;
+  padding: 11px 22px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  margin: 4px;
+  transition: all 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+  background: #9fd5f8;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px #9fd5f850;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Tables */
+
+table {
+  width: 100%;
+  background: white;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 2px solid #dcefff;
+  border-radius: 22px;
+  overflow: hidden;
+  margin-top: 16px;
+  margin-bottom: 24px;
+  box-shadow: 0 6px 20px #8bc5eb15;
+}
+
+th, td {
+  padding: 15px;
+  text-align: left;
+  border: none;
+  border-bottom: 1px solid #e3f1fc;
+  overflow-wrap: anywhere;
+}
+
+th {
+  background: #d4edff;
+  color: #365d80;
+  font-weight: 700;
+}
+
+tbody tr:nth-child(even) {
+  background: #f5fbff;
+}
+
+tbody tr:hover {
+  background: #edf8ff;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+/* Delete Buttons */
+
+td button {
+  background: #ffe5ed;
+  color: #a34465;
+  border: 1px solid #ffd0df;
+  padding: 8px 18px;
+}
+
+td button:hover:not(:disabled) {
+  background: #ffd0df;
+  box-shadow: 0 4px 10px #ffd0df70;
+}
+
+/* Feedback Messages */
+
+.success, .success-message {
+  color: #387b63;
+  background: #e5f8ef;
+  border-radius: 16px;
+  padding: 12px 18px;
+}
+
+.error, .error-message {
+  color: #a34465;
+  background: #ffe5ed;
+  border-radius: 16px;
+  padding: 12px 18px;
+}
+
+.loading {
+  color: #527b99;
+  background: #e3f3ff;
+  border-radius: 16px;
+  padding: 12px 18px;
+}
+
+hr {
+  border: none;
+  border-top: 2px dashed #c4e3f8;
+  margin: 32px 0;
+}
+
+/* Accessibility */
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #4a95c7;
+  outline-offset: 3px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+  #app {
+    padding: 16px;
+  }
+
+  nav {
+    justify-content: center;
+    padding: 8px;
+    gap: 5px;
+  }
+
+  nav a {
+    padding: 10px 16px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+
+  form {
+    padding: 18px;
+    border-radius: 22px;
+  }
+
+  input, select {
+    width: 100%;
+    margin: 5px 0 12px;
+  }
+
+  button {
+    padding: 10px 16px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  th, td {
+    padding: 10px;
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+
+  button:hover {
+    transform: none;
+  }
+}
